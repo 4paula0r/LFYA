@@ -1,0 +1,13 @@
+=== REPORTE DE ERRORES ===
+
+Total de errores encontrados: 7
+
+1. Error sintáctico en línea 11, columna 17: No hay producción para [TermP, (]. Token inesperado: '('
+2. Error sintáctico en línea 11, columna 17: No hay producción para [ExprP, (]. Token inesperado: '('
+3. Error sintáctico en línea 11, columna 17: Se esperaba ';' pero se encontró '('. Sugerencia: insertar ';' antes de '('.
+4. Error sintáctico en línea 11, columna 18: Se esperaba ';' pero se encontró 'x'. Sugerencia: insertar ';' antes de 'x'.
+5. Error sintáctico en línea 11, columna 19: Se esperaba ';' pero se encontró ','. Sugerencia: insertar ';' antes de ','.
+6. Error sintáctico en línea 11, columna 21: Se esperaba ';' pero se encontró '10'. Sugerencia: insertar ';' antes de '10'.
+7. Error sintáctico en línea 11, columna 23: Se esperaba ';' pero se encontró ')'. Sugerencia: insertar ';' antes de ')'.
+
+=== FIN DEL REPORTE ===
